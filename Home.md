@@ -73,3 +73,9 @@ Last but not least there was a bug in the bootstrap with gawk, which may have be
                 sys-apps/file
                 app-admin/eselect
 ```
+
+The idea of the bootstrap is basically:
+* stage1: build python and portage (gentoo installer) using system tools
+* stage2: bootstrap gcc which uses system libraries
+* stage3: build minimal system using that gcc and new gcc using new libraries
+Then it makes a "world", the system set. If you make it that far I [Bart] can help you further down the line.
