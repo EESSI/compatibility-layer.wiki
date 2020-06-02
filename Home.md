@@ -7,6 +7,7 @@
 * general notes: https://docs.google.com/document/d/1F1WAsHJrfr_SnK09OyZG6oifAanHiQdkpJZ24N0GytM
 * modified bootstrap script: https://github.com/ComputeCanada/gentoo-overlay/blob/master/scripts/bootstrap-prefix-stable-nixpkgs.sh
   * some of this is only required to bootstrap from Nix environment
+* `gentoo/2020` module: https://github.com/ComputeCanada/software-stack-custom/blob/master/modules/gentoo/2020.lua.core
 
 First thing to try:
 ```
