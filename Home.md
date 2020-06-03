@@ -16,6 +16,8 @@ chmod +x bootstrap-prefix.sh
 EPREFIX=/cvmfs/soft.computecanada.ca/gentoo/2020 ./bootstrap-prefix.sh
 ```
 
+(see also https://wiki.gentoo.org/wiki/Project:Prefix/Bootstrap)
+
 This makes it stable:
 ```diff
 @@ -1500,6 +1500,9 @@
