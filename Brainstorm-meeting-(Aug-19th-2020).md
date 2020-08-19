@@ -11,8 +11,8 @@
 
 ### Testing
 
-* How do we test things/updates? We probably need a dev branch/repo for this as well, but Peter was also thinking about making a tarball of a minimal prefix, which we can maybe use for testing in a container / github actions.
-* Use snapshots?
+* How do we test things/updates? We probably need a dev branch/repo for this as well. Can we use the CI / github actions with a daily Gentoo Prefix build that Carlos found? https://github.com/EESSI/compatibility-layer/issues/3#issuecomment-674910901 .
+* Use cvmfs snapshots?
 
 ### Directory structure
 
