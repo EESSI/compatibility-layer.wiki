@@ -1,4 +1,27 @@
 * Wed Aug 19th 2020, 11am CEST
 * attending: Kenneth Hoste, Bob Droge, Peter Stol, ...
 
-* ...
+### Packages
+
+* What is part of the comp layer and what is not, i.e. which things should (not) be included?
+
+### Management
+
+* How do we manage this thing? Who can modify it and how?
+
+### Testing
+
+* How do we test things/updates? We probably need a dev branch/repo for this as well, but Peter was also thinking about making a tarball of a minimal prefix, which we can maybe use for testing in a container / github actions.
+* Use snapshots?
+
+### Directory structure
+
+* cfr. https://github.com/EESSI/filesystem-layer/issues/32
+
+### Installation procedure
+
+Do we just keep it as it is for now, or does someone want to look into alternatives?
+
+### Other
+
+* Client init script (though this also overlaps with the software layer)
