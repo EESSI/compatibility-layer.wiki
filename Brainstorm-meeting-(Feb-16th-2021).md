@@ -77,6 +77,8 @@
 
 ## Next release (2021.02)
 
+* start project dashboard
+
 * make glibc pick up on `/opt/eessi/lib64` (see above)
 
 * collapse `gentoo-overlay` into `compatibility-layer`
