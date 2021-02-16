@@ -1,0 +1,1 @@
+Attending: Bob, Terje, Kenneth, 
